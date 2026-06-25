@@ -5,12 +5,12 @@ import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import ParticlesBackground from "./components/ParticlesBackground";
+
 
 function App() {
   return (
     <>
-     <ParticlesBackground />
+  
       <Navbar />
       <Hero />
       <About />
